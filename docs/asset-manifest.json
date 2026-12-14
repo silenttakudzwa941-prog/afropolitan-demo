@@ -1,0 +1,135 @@
+[
+  {
+    "path": "images/drinks/cocktails-together.webp",
+    "source": "image.png",
+    "width": 1350,
+    "height": 1800,
+    "sha256": "7b4ccd5398ac5a1d18c1890abe172d54e3845b29a45de0078dbc035a7d57d789"
+  },
+  {
+    "path": "images/venue/lounge-interior.webp",
+    "source": "image(1).png",
+    "width": 1350,
+    "height": 1800,
+    "sha256": "f6cb119219bd991abdaff0d8c9d9e6b12e1b1442e60490153ef4a08bedbb3c38"
+  },
+  {
+    "path": "images/food/sharing-platter.webp",
+    "source": "image(2).png",
+    "width": 1350,
+    "height": 1800,
+    "sha256": "63419ddb0e8de4aeb7a3d68148d81bfe1466c7d71c7e7d2a3f02f1117f4a82c4"
+  },
+  {
+    "path": "images/events/classic-friday-dj-chyna.webp",
+    "source": "image(3).png",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "c4100ced3f885d60828be783a50cbf69557c126c4c14053db4f6c0596924874d"
+  },
+  {
+    "path": "images/promotions/grilled-chicken.webp",
+    "source": "image(4).png",
+    "width": 1088,
+    "height": 1328,
+    "sha256": "42e3fc4386acef6e9becfaf976f9765b246dc7599668503b433a66e396be5a2d"
+  },
+  {
+    "path": "images/events/thursday-afrohouse.webp",
+    "source": "image(5).png",
+    "width": 1168,
+    "height": 1520,
+    "sha256": "6eda5060755ccdc4ea24d1949ae5244c0d8da650c88b62911babd43f6d8c4362"
+  },
+  {
+    "path": "images/promotions/lounge-good-vibes.webp",
+    "source": "image(6).png",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "731ec7d1fd1000e5f51b2119a2d3080a94f9e186e06951ab5a3ae5b9ed4add1e"
+  },
+  {
+    "path": "images/events/classic-friday-dj-nizy.webp",
+    "source": "image(7).png",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "fe3c870b1b445e3a9e03f062e42a6056c74a3ab5a31396a8de5d86b2263939db"
+  },
+  {
+    "path": "images/promotions/your-table-is-waiting.webp",
+    "source": "image(8).png",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "b169a40b8b262c02500a47291648822fba37f32ca47f5563346cbdcbbd196df2"
+  },
+  {
+    "path": "images/promotions/traditional-meal.webp",
+    "source": "image(9).png",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "68d2f583f61007ed472a7b893cbce516d46f995db650c673a8db5f9d43aab13d"
+  },
+  {
+    "path": "images/lifestyle/friends-dining.webp",
+    "source": "image(10).png",
+    "width": 1351,
+    "height": 1800,
+    "sha256": "1846c3ce2e9581d0e4dd4c4ed5ee18d0aa917a2ddaff4f2b52bc79687197eac3"
+  },
+  {
+    "path": "images/promotions/mazondo-and-chicken-livers.webp",
+    "source": "image(20261214-105411).png",
+    "width": 1088,
+    "height": 1344,
+    "sha256": "79d41c2200317d2292df2da85a32bd893d5910884a52e5f1bacd5f7715cc9924"
+  },
+  {
+    "path": "images/promotions/group-dining.webp",
+    "source": "image(20261214-105432).png",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "d36904798d50a1cbc1f2fabfe2c31d3a0821f39360da2e15c78f56ff51b5d073"
+  },
+  {
+    "path": "images/promotions/bartender.webp",
+    "source": "image(20261214-105445).png",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "b8dcd086b5763e75f09959c9e8e5d1a7f5432bce799fa7acee91d40bcbb8493a"
+  },
+  {
+    "path": "images/promotions/chef.webp",
+    "source": "image(20261214-105501).png",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "bedac55d1c9a7b173e3fef8997517c8eb5813e9fa827fa06740c8788cd1ddaf2"
+  },
+  {
+    "path": "images/food/traditional-and-grill-selection.webp",
+    "source": "image(20261214-105515).png",
+    "width": 1445,
+    "height": 1800,
+    "sha256": "6130cd66433f06fd88c6e3f0a564392046945a6d1a4946f9af22e2bf73bcfdac"
+  },
+  {
+    "path": "images/promotions/grilled-skewers.webp",
+    "source": "image(20261214-105535).png",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "80d8fba00a1906bcd344955566b2859369a47a21abcb812d23a05db476924160"
+  },
+  {
+    "path": "images/promotions/red-velvet-dessert.webp",
+    "source": "image(20261214-105558).png",
+    "width": 1403,
+    "height": 1753,
+    "sha256": "e70593f7cd63f82e1368e71ce63875dfc45f98e99512643e83123bb73a6f9c35"
+  },
+  {
+    "path": "images/events/travellers-band.webp",
+    "source": "image(20261214-105614).png",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "dddd001f34635b8222da2c142baf6393f739cac5c6f0d1628b9567ce8949de31"
+  }
+]
